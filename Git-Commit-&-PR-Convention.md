@@ -2,7 +2,7 @@
 
 이 페이지는 협업을 위한 Git 사용 Convention에 대해 설명합니다.
 
-작업을 시작할때는 먼저 Assigned된 Issue를 위한 작업 브랜치를 생성합니다. 하나의 이슈는 하나의 작업 브랜치를 가지게 됩니다. 이때 작업 브랜치는 Issue의 번호를 이름의 prefix로 가집니다.
+작업을 시작할때는 먼저 Assigned된 Issue를 위한 작업 브랜치를 생성합니다. 하나의 이슈는 하나의 작업 브랜치를 가지게 됩니다. 이때 작업 브랜치는 Issue의 번호를 따 이름의 prefix로 가집니다.
 
 **[Branch 생성 명령어]**  
 `git checkout -b issue-[ISSUE_NUMBER]/[issue_description]`  
