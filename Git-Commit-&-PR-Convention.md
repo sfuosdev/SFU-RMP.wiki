@@ -16,7 +16,7 @@ e.g.
 `git add .`  _<--프로젝트 Root에서 입력_  
 `git commit "add font field to theme provider"`
 
-브랜치에서 작업이 끝나면 Pull Request를 오픈해야 합니다. 작업 브랜치는 항상 Develop에 Merging하는 방향으로 오픈되어야 합니다. 오픈된 Pull Request가 closed 되기 위해서는 Branch Rule에 따라 동료 Reviewer에게 일정 수의 Approval를 필요로 합니다.
+브랜치에서 작업이 끝나면 Pull Request를 오픈해야 합니다. 작업 브랜치는 항상 Develop에 Merge하는 방향으로 오픈되어야 합니다. 오픈된 Pull Request가 closed 되기 위해서는 Branch Rule에 따라 동료 Reviewer에게 일정 수의 Approval를 필요로 합니다.
   
 
 ![](https://drive.google.com/uc?id=18dsJ3wFPmm499RbhwlL6bM0ex0ZjecYN)  
