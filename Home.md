@@ -1,5 +1,5 @@
 Welcome to the SFU-RMP wiki!
 
-![](https://iili.io/HaHNW1p.md.png)
+![](https://drive.google.com/uc?id=15D8cnUwQC2jUhf3erpERzVWeGHOt_X5k)  
 
 [Git Commit & PR Convention](https://github.com/jiin-kim109/SFU-RMP/wiki/Git-Commit-&-PR-Convention)
