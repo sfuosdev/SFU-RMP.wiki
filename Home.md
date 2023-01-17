@@ -10,8 +10,8 @@ https://discord.gg/zRGwrTnj
 
 Notify on Discord for PR approvals  
 
-The extension uses ES6 Javascript but you must explicitly put .js at the end of the import source (no auto js loading).  
-We will not use any sort of bundlers so packages are only allowed to be installed as dev dependencies.  
+Note that although the extension uses ES6 grammer, you must explicitly put .js at the end of the import source as it doesn't support auto js loading.  
+We will not use any sort of the js bundlers so packages are only allowed to be installed as dev dependencies.  
 
 loader.js <-- entry point  
 style.css <-- global css file  
