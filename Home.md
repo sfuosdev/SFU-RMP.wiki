@@ -8,6 +8,12 @@ Welcome to the SFU-RMP wiki!
 **Discord**  
 https://discord.gg/zRGwrTnj  
 
-For each issue, you should  
-1. Make a PR and notify on Discord for approvals
+Notify on Discord for PR approvals  
+
+The extension uses ES6 Javascript but you must explicitly put .js at the end of the import source (no auto js loading).  
+We will not use any sort of bundlers so packages are only allowed to be installed as dev dependencies.  
+
+loader.js <-- entry point  
+style.css <-- global css file  
+
 
