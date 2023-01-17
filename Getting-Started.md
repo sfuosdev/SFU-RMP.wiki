@@ -4,6 +4,8 @@ https://yanacoding.tistory.com/4
 Pull Request 란?  
 https://velog.io/@zansol/Pull-Request-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0  
 
+반드시 작업 중에 주기적으로 **git pull origin develop** 명령어를 입력해주세요!
+
 
 **1)개발환경을 세팅해보자!**  
 https://docs.google.com/document/d/1PVONW4enopTrhkuGxUywdysWDBo-FVWmvcXOfiVKpgg  
