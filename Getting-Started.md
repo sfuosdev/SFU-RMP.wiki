@@ -1,1 +1,23 @@
-getting started
+Git 이란?  
+https://yanacoding.tistory.com/4  
+
+Pull Request 란?  
+https://velog.io/@zansol/Pull-Request-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0  
+
+
+**1)개발환경을 세팅해보자!**  
+https://docs.google.com/document/d/1PVONW4enopTrhkuGxUywdysWDBo-FVWmvcXOfiVKpgg  
+
+**2)작업을 시작해보자!**  
+https://docs.google.com/document/d/1Xz63Tq4Le5_M488KAFYkKaMbirGcDTTS_lRmdV4aeFg/edit?usp=sharing  
+
+**3)테스트를 작성해보자!**  
+https://docs.google.com/document/d/1qHk091KQ1fKzR29fTUyS3TDxoQxa7DDWYANwhYZMyrw/edit?usp=sharing  
+
+**4)PR를 만들고 Review를 받아보자!**  
+https://docs.google.com/document/d/14jhONeJAKqX62bp1xEUsrKOoiixm2z6RZ494ZmT_e_8/edit?usp=sharing  
+
+여기까지 읽으셨다면,  
+
+Gitflow란?  
+https://subicura.com/git/guide/github-flow.html#gui-%E1%84%83%E1%85%A9%E1%84%80%E1%85%AE-%E1%84%89%E1%85%A1%E1%84%8B%E1%85%AD%E1%86%BC%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5  
