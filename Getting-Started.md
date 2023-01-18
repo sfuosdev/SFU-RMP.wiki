@@ -14,7 +14,7 @@ https://ko.javascript.info/modules-intro
 
 MVC란?  
 https://cocoon1787.tistory.com/733  
-저희는 엄밀히 이 패턴을 따라가는건 아니고 모델의 개념만 필요합니다. 
+저희는 엄밀히 이 패턴을 따라가는건 아니고 모델 개념만 응용해서 사용합니다. 
 
 Gitflow란?  
 https://subicura.com/git/guide/github-flow.html#gui-%E1%84%83%E1%85%A9%E1%84%80%E1%85%AE-%E1%84%89%E1%85%A1%E1%84%8B%E1%85%AD%E1%86%BC%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5  
