@@ -4,6 +4,9 @@ https://yanacoding.tistory.com/4
 Pull Request 란?  
 https://velog.io/@zansol/Pull-Request-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0  
 
+JSON 이란?  
+https://velog.io/@surim014/JSON%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80  
+
 반드시 작업 중에 주기적으로 **git pull origin develop** 명령어를 입력해주세요!
 
 
