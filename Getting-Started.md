@@ -10,8 +10,10 @@ https://velog.io/@surim014/JSON%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA
 Gitflow란?  
 https://subicura.com/git/guide/github-flow.html#gui-%E1%84%83%E1%85%A9%E1%84%80%E1%85%AE-%E1%84%89%E1%85%A1%E1%84%8B%E1%85%AD%E1%86%BC%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5  
 
-MVC란? 저희는 엄밀이 이 패턴을 따라가는건 아니고 모델의 개념만 필요합니다.  
+MVC란?  
 https://cocoon1787.tistory.com/733  
+저희는 엄밀히 이 패턴을 따라가는건 아니고 모델의 개념만 필요합니다. 
+
 
 반드시 작업 중에 주기적으로 **git pull origin develop** 명령어를 입력해주세요!
 
