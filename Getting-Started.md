@@ -1,4 +1,4 @@
-**개념적인 부분입니다.**  
+**유용한 개념들입니다.**  
 
 Git 이란?  
 https://yanacoding.tistory.com/4  
