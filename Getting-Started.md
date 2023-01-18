@@ -1,4 +1,4 @@
-_**General한 내용입니다.**_  
+**개념적인 부분입니다.**  
 
 Git 이란?  
 https://yanacoding.tistory.com/4  
@@ -23,7 +23,7 @@ https://subicura.com/git/guide/github-flow.html#gui-%E1%84%83%E1%85%A9%E1%84%80%
 
 반드시 작업 중에 주기적으로 **git pull origin develop** 명령어를 입력해주세요!
 
-_**공통 튜토리얼 입니다.**_  
+**공통 튜토리얼 입니다.**  
 
 
 **1)개발환경을 세팅해보자!**  
@@ -40,7 +40,7 @@ https://docs.google.com/document/d/14jhONeJAKqX62bp1xEUsrKOoiixm2z6RZ494ZmT_e_8/
 
 
 ****
-_**특정 Task에 관련된 튜토리얼 입니다.**_  
+**특정 Task에 관련된 튜토리얼 입니다.**  
 
 query.js 만들기  
 https://docs.google.com/document/d/11YBwsF4tbXOib4E2wTAwt2prT-FG3mbiOBfqnyy1Nj0/edit?usp=sharing  
@@ -49,7 +49,7 @@ RMP model 만들기
 https://docs.google.com/document/d/10M1LRGKuOa0U3l0AzBobm4sDPlPEpNF7kKw_ROuWP_Q/edit?usp=sharing  
 
 ****
-_**여러 에러에 대한 Solution입니다.**_  
+**여러 에러에 대한 Solution입니다.**  
 
 Jest에서 테스트 시 "TextEncoder is not defined" 에러를 보시게 될 수도 있습니다. Jest가 테스트 하는 스크립트가 JSDOM을 사용하면 발생하게 되는데 .test.js파일 최상단에 주석으로
 
