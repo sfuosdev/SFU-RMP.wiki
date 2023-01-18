@@ -7,6 +7,9 @@ https://velog.io/@zansol/Pull-Request-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0
 JSON 이란?  
 https://velog.io/@surim014/JSON%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80  
 
+Javascript 모듈이란?  
+https://ko.javascript.info/modules-intro  
+
 MVC란?  
 https://cocoon1787.tistory.com/733  
 저희는 엄밀히 이 패턴을 따라가는건 아니고 모델의 개념만 필요합니다. 
