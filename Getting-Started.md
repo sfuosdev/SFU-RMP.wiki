@@ -44,9 +44,7 @@ https://docs.google.com/document/d/11YBwsF4tbXOib4E2wTAwt2prT-FG3mbiOBfqnyy1Nj0/
 
 Jest에서 테스트 시 "TextEncoder is not defined" 에러를 보시게 될 수도 있습니다. Jest가 테스트 하는 스크립트가 JSDOM을 사용하면 발생하게 되는데 .test.js파일 최상단에 주석으로
 
-`
-/**
- * @jest-environment node
- */
-`
+/**  
+ * @jest-environment node  
+ */  
 을 붙이면 해결됩니다.
