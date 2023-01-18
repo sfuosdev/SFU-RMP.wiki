@@ -7,6 +7,9 @@ https://velog.io/@zansol/Pull-Request-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0
 JSON 이란?  
 https://velog.io/@surim014/JSON%EC%9D%B4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80  
 
+Gitflow란?  
+https://subicura.com/git/guide/github-flow.html#gui-%E1%84%83%E1%85%A9%E1%84%80%E1%85%AE-%E1%84%89%E1%85%A1%E1%84%8B%E1%85%AD%E1%86%BC%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5  
+
 반드시 작업 중에 주기적으로 **git pull origin develop** 명령어를 입력해주세요!
 
 
@@ -22,7 +25,3 @@ https://docs.google.com/document/d/1qHk091KQ1fKzR29fTUyS3TDxoQxa7DDWYANwhYZMyrw/
 **4)PR를 만들고 Review를 받아보자!**  
 https://docs.google.com/document/d/14jhONeJAKqX62bp1xEUsrKOoiixm2z6RZ494ZmT_e_8/edit?usp=sharing  
 
-여기까지 읽으셨다면,  
-
-Gitflow란?  
-https://subicura.com/git/guide/github-flow.html#gui-%E1%84%83%E1%85%A9%E1%84%80%E1%85%AE-%E1%84%89%E1%85%A1%E1%84%8B%E1%85%AD%E1%86%BC%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5  
