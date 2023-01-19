@@ -38,7 +38,7 @@ https://docs.google.com/document/d/1qHk091KQ1fKzR29fTUyS3TDxoQxa7DDWYANwhYZMyrw/
 **4)PR를 만들고 Review를 받아보자!**  
 https://docs.google.com/document/d/14jhONeJAKqX62bp1xEUsrKOoiixm2z6RZ494ZmT_e_8/edit?usp=sharing  
 
-**5)유닛 테스트 작성해보기**  
+**5)유닛 테스트 작성해보기 (3번 단락까지는 model을 구현하는 내용입니다. 가볍게 훑어주시고 4번 단락부터 봐주세요)**  
 https://docs.google.com/document/d/10M1LRGKuOa0U3l0AzBobm4sDPlPEpNF7kKw_ROuWP_Q/edit?usp=sharing  
 
 ****
