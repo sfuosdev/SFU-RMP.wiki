@@ -32,7 +32,7 @@ https://docs.google.com/document/d/1PVONW4enopTrhkuGxUywdysWDBo-FVWmvcXOfiVKpgg
 **2)작업을 시작해보자!**  
 https://docs.google.com/document/d/1Xz63Tq4Le5_M488KAFYkKaMbirGcDTTS_lRmdV4aeFg/edit?usp=sharing  
 
-**3)작성한 코드를 테스트하는 방법**  
+**3)작성한 코드를 테스트하기**  
 https://docs.google.com/document/d/1qHk091KQ1fKzR29fTUyS3TDxoQxa7DDWYANwhYZMyrw/edit?usp=sharing  
 
 **4)PR를 만들고 Review를 받아보자!**  
