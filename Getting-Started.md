@@ -38,15 +38,14 @@ https://docs.google.com/document/d/1qHk091KQ1fKzR29fTUyS3TDxoQxa7DDWYANwhYZMyrw/
 **4)PR를 만들고 Review를 받아보자!**  
 https://docs.google.com/document/d/14jhONeJAKqX62bp1xEUsrKOoiixm2z6RZ494ZmT_e_8/edit?usp=sharing  
 
+**5)유닛 테스트 작성해보기**  
+https://docs.google.com/document/d/10M1LRGKuOa0U3l0AzBobm4sDPlPEpNF7kKw_ROuWP_Q/edit?usp=sharing  
 
 ****
 **특정 Task에 관련된 튜토리얼 입니다.**  
 
 query.js 만들기  
 https://docs.google.com/document/d/11YBwsF4tbXOib4E2wTAwt2prT-FG3mbiOBfqnyy1Nj0/edit?usp=sharing  
-
-RMP model 만들기  
-https://docs.google.com/document/d/10M1LRGKuOa0U3l0AzBobm4sDPlPEpNF7kKw_ROuWP_Q/edit?usp=sharing  
 
 Popup 만들기  
 https://docs.google.com/document/d/1nGl1aKRKc_C18q4dAEFxKBrNEQANgpCn_n7-ptEzMZM/edit?usp=sharing  
