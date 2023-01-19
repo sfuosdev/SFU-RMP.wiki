@@ -48,6 +48,9 @@ https://docs.google.com/document/d/11YBwsF4tbXOib4E2wTAwt2prT-FG3mbiOBfqnyy1Nj0/
 RMP model 만들기  
 https://docs.google.com/document/d/10M1LRGKuOa0U3l0AzBobm4sDPlPEpNF7kKw_ROuWP_Q/edit?usp=sharing  
 
+Popup 만들기  
+https://docs.google.com/document/d/1nGl1aKRKc_C18q4dAEFxKBrNEQANgpCn_n7-ptEzMZM/edit?usp=sharing  
+
 ****
 **여러 에러에 대한 Solution입니다.**  
 
