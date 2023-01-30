@@ -36,6 +36,6 @@
 
 ### Action Items
 
-* [ ] Use Discord for PR, Q&A, Communication
-+ [ ] 망고
-- [ ] 바나나
++ [ ] Use Discord for PR, Q&A, Communication
++ [ ] At least one UT/Integration test should cover each module/function
++ [ ] 바나나
