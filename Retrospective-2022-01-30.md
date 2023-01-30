@@ -37,5 +37,5 @@
 ### Action Items
 
 + [ ] Use Discord for PR, Q&A, Communication
-+ [ ] Create Pull Request for an assigned task by the end of the iteration
++ [ ] Create Pull Requests for assigned tasks by the end of the iteration
 + [ ] At least one UT/Integration test should cover each module/function
