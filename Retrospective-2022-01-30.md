@@ -15,7 +15,7 @@
 ### Overview
 |Demo||
 |--|--|
-|[@jiin-kim109](https://github.com/jiin-kim109)|sharing current progress|
+|[@jiin-kim109](https://github.com/jiin-kim109)|share current progress|
 
 ***
 
