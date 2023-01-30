@@ -34,7 +34,7 @@
 ***
 
 
-### Actions
+### Action Items
 
 * [ ] 딸기
 + [x] 망고
