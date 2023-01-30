@@ -36,6 +36,6 @@
 
 ### Actions
 
-<span style="color:green">* [ ] 딸기</span>
+* [ ] 딸기
 + [x] 망고
 - [x] 바나나
