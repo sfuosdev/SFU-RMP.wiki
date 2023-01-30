@@ -36,6 +36,6 @@
 
 ### Action Items
 
-* [ ] Use Discord for Q&A, communication, and sharing PR
+* [ ] Use Discord for PR, Q&A, communication
 + [ ] 망고
 - [ ] 바나나
