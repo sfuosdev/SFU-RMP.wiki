@@ -1,4 +1,4 @@
-|Name|
+|Team|
 |--|
 |[@jiin-kim109](https://github.com/jiin-kim109)|
 |[@chaiwonyoun](https://github.com/chaiwonyoun)|
