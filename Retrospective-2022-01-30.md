@@ -36,6 +36,6 @@
 
 ### Action Items
 
-* [ ] 딸기
-+ [x] 망고
-- [x] 바나나
+* [ ] Use Discord for Q&A, communication, and sharing PR
++ [ ] 망고
+- [ ] 바나나
