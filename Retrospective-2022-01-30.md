@@ -34,7 +34,7 @@
 ***
 
 
-### Action Items
+### Iteration Checklist
 
 + [ ] Use Discord for PR, Q&A, Communication
 + [ ] Create Pull Requests for assigned tasks by the end of the iteration
