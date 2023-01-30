@@ -38,4 +38,4 @@
 
 + [ ] Use Discord for PR, Q&A, Communication
 + [ ] Create Pull Requests for assigned tasks by the end of the iteration
-+ [ ] At least one UT/Integration test should cover each module/function
++ [ ] At least one UT/Integration test should cover each functionality
