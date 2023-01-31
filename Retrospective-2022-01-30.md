@@ -36,7 +36,7 @@
 
 |What needs improvement?||
 |--|--|
-|.|.|
+|[@jiin-kim109](https://github.com/jiin-kim109)|디자인 overview 공유를 초기 시점부터 했으면 좋았겠다|
 
 
 ***
@@ -44,6 +44,6 @@
 
 ### Iteration Checklist
 
-+ [ ] Use Discord for PR, Q&A, Communication
-+ [ ] Create Pull Requests for assigned tasks by the end of the iteration
++ [X] Use Discord for PR, Q&A, Communication
++ [X] Create Pull Requests for assigned tasks by the end of the iteration
 + [ ] At least one UT/Integration test should cover each module/function
