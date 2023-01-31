@@ -25,10 +25,10 @@
 |[@jiin-kim109](https://github.com/jiin-kim109)|테스트 셋업 잘됨, RMP 모델 잘 만들어짐|.|
 |[@chaiwonyoun](https://github.com/chaiwonyoun)||popup ui 작업이 조금 지체됨|
 |[@iainchun](https://github.com/iainchun)|.|.|
-|[@jieonL](https://github.com/jieonL)|.|.|
-|[@SHKim331](https://github.com/SHKim331)|.|.|
-|[@shp2018](https://github.com/shp2018)|.|.|
-|[@TommyTroll123](https://github.com/TommyTroll123)|.|.|
+|[@jieonL](https://github.com/jieonL)||작업이 조금 지체됨|
+|[@SHKim331](https://github.com/SHKim331)||ui(+말풍선) 조금 지체됨|
+|[@shp2018](https://github.com/shp2018)|storage.js가 chrome.storage API를 활용해 데이터를 저장/추출 함||
+|[@TommyTroll123](https://github.com/TommyTroll123)|||
 
 
 ***
