@@ -22,8 +22,8 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|[@jiin-kim109](https://github.com/jiin-kim109)|.|.|
-|[@chaiwonyoun](https://github.com/chaiwonyoun)|.|.|
+|[@jiin-kim109](https://github.com/jiin-kim109)|테스트 셋업 잘됨, RMP 모델 잘 만들어짐|.|
+|[@chaiwonyoun](https://github.com/chaiwonyoun)||popup ui 작업이 조금 지체됨|
 |[@iainchun](https://github.com/iainchun)|.|.|
 |[@jieonL](https://github.com/jieonL)|.|.|
 |[@SHKim331](https://github.com/SHKim331)|.|.|
