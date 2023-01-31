@@ -22,12 +22,12 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|[@jiin-kim109](https://github.com/jiin-kim109)|테스트 셋업 잘됨, RMP 모델 잘 만들어짐|.|
-|[@chaiwonyoun](https://github.com/chaiwonyoun)||popup ui 작업이 조금 지체됨|
-|[@iainchun](https://github.com/iainchun)|mySchedule에 instructor에 강조와 popup UI를 넣음|popup ui가 마음에 들지 않는다|
-|[@jieonL](https://github.com/jieonL)||작업이 조금 지체됨|
-|[@SHKim331](https://github.com/SHKim331)||ui(+말풍선) 조금 지체됨|
-|[@shp2018](https://github.com/shp2018)|storage.js가 chrome.storage API를 활용해 데이터를 저장/추출 함||
+|[@jiin-kim109](https://github.com/jiin-kim109)|test config and Github Action setup went well. More than half of the assigned tasks are done as expected :)|Would've been better if we could spend more time together on overall system design|
+|[@chaiwonyoun](https://github.com/chaiwonyoun)||popup.js has been delayed|
+|[@iainchun](https://github.com/iainchun)|rendering on mySchedule went well|need improvement on styling|
+|[@jieonL](https://github.com/jieonL)||task has been delayed|
+|[@SHKim331](https://github.com/SHKim331)||task has been delayed|
+|[@shp2018](https://github.com/shp2018)|storage.js went well||
 |[@TommyTroll123](https://github.com/TommyTroll123)|||
 
 
