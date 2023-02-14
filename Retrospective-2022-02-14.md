@@ -14,7 +14,7 @@
 
 |Demo||
 |--|--|
-|[@jiin-kim109](https://github.com/jiin-kim109)|share current progress|
+|||
 
 
 ***
@@ -22,7 +22,7 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|[@jiin-kim109](https://github.com/jiin-kim109)|||
+|[@jiin-kim109](https://github.com/jiin-kim109)||rmp PR is up|
 |[@chaiwonyoun](https://github.com/chaiwonyoun)|||
 |[@iainchun](https://github.com/iainchun)||
 |[@jieonL](https://github.com/jieonL)|||
