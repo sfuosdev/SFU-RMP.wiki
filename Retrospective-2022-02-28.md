@@ -22,7 +22,7 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|[@jiin-kim109](https://github.com/jiin-kim109)|||
+|[@jiin-kim109](https://github.com/jiin-kim109)||query.js not working as expected|
 |[@chaiwonyoun](https://github.com/chaiwonyoun)|||
 |[@iainchun](https://github.com/iainchun)||
 |[@jieonL](https://github.com/jieonL)|||
@@ -46,4 +46,4 @@
 
 + [X] Use Discord for PR, Q&A, Communication
 + [X] Create Pull Requests for assigned tasks by the end of the iteration
-+ [ ] At least one UT/Integration test should cover each module/function
++ [X] At least one UT/Integration test should cover each module/function
