@@ -22,9 +22,9 @@
 
 |Name|What went well|What could've done better|
 |--|--|--|
-|[@jiin-kim109](https://github.com/jiin-kim109)||query.js not working as expected|
+|[@jiin-kim109](https://github.com/jiin-kim109)||not able to finish my ticket|
 |[@chaiwonyoun](https://github.com/chaiwonyoun)|||
-|[@iainchun](https://github.com/iainchun)||
+|[@iainchun](https://github.com/iainchun)|||
 |[@jieonL](https://github.com/jieonL)|||
 |[@SHKim331](https://github.com/SHKim331)|||
 |[@shp2018](https://github.com/shp2018)|||
